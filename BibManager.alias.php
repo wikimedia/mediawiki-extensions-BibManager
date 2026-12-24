@@ -36,3 +36,33 @@ $specialPageAliases['de-formal'] = [
 	'BibManagerImport'      => [ 'Bibliographieeinträge importieren' ],
 	'BibManagerExport'      => [ 'Bibliographieeinträge exportieren' ]
 ];
+
+$specialPageAliases['zh'] = [
+	'BibManagerCreate'      => [ 'BibManagerCreate' ],
+	'BibManagerDelete'      => [ 'BibManagerDelete' ],
+	'BibManagerEdit'        => [ 'BibManagerEdit' ],
+	'BibManagerList'        => [ 'BibManagerList' ],
+	'BibManagerListAuthors' => [ 'BibManagerListAuthors' ],
+	'BibManagerImport'      => [ 'BibManagerImport' ],
+	'BibManagerExport'      => [ 'BibManagerExport' ]
+];
+
+$specialPageAliases['zh-hans'] = [
+	'BibManagerCreate'      => [ 'BibManager创建', 'BibManager创建入口', '创建BibEntry' ],
+	'BibManagerDelete'      => [ 'BibManager删除', 'BibManager删除入口', '删除BibEntry' ],
+	'BibManagerEdit'        => [ 'BibManager编辑', 'BibManager编辑入口', '编辑BibEntry' ],
+	'BibManagerList'        => [ 'BibManager列表', 'BibManager概览', '列出BibEntries' ],
+	'BibManagerListAuthors' => [ 'BibManager作者列表', '按作者列出BibEntries' ],
+	'BibManagerImport'      => [ 'BibManager导入', 'BibManager导入入口', '导入BibEntry' ],
+	'BibManagerExport'      => [ 'BibManager导出', 'BibManager导出入口', '导出BibEntry' ]
+];
+
+$specialPageAliases['zh-hant'] = [
+	'BibManagerCreate'      => [ 'BibManager建立', 'BibManager建立入口', '建立BibEntry' ],
+	'BibManagerDelete'      => [ 'BibManager刪除', 'BibManager刪除入口', '刪除BibEntry' ],
+	'BibManagerEdit'        => [ 'BibManager編輯', 'BibManager編輯入口', '編輯BibEntry' ],
+	'BibManagerList'        => [ 'BibManager列表', 'BibManager概覽', '列出BibEntries' ],
+	'BibManagerListAuthors' => [ 'BibManager作者列表', '按作者列出BibEntries' ],
+	'BibManagerImport'      => [ 'BibManager匯入', 'BibManager匯入入口', '匯入BibEntry' ],
+	'BibManagerExport'      => [ 'BibManager匯出', 'BibManager匯出入口', '匯出BibEntry' ]
+];
